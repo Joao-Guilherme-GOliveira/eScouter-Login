@@ -1,0 +1,8 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.LogineScouter" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/fundo_app</item>
+    </style>
+
+    <style name="Theme.LogineScouter" parent="Base.Theme.LogineScouter" />
+</resources>
